@@ -10,8 +10,8 @@ pysdd.fnf_c
 from . cimport sddapi_c
 from . cimport compiler_c
 
-cdef extern from "fnf.h":
+cdef extern from "sdd/fnf.h":
     void free_fnf(compiler_c.Fnf* fnf)
 
-# cdef extern from "fnf_wrapper.h":
+# cdef extern from "sdd/fnf_wrapper.h":
 #     void free_fnf_wrapper(compiler_c.Fnf* fnf)

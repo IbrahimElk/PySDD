@@ -8,7 +8,7 @@ __license__ = "APL"
 
 from . cimport sddapi_c
 
-cdef extern from "compiler.h":
+cdef extern from "sdd/compiler.h":
     ctypedef struct SddCompilerOptions:
         # input files
         char* cnf_filename         # input cnf filename

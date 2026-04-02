@@ -10,13 +10,13 @@ pysdd.io_c
 from . cimport sddapi_c
 from . cimport compiler_c
 
-cdef extern from "io.h":
+cdef extern from "sdd/io.h":
     compiler_c.Fnf* read_fnf(const char* filename);
     compiler_c.Cnf* read_cnf(const char* filename);
     compiler_c.Dnf* read_dnf(const char* filename);
 
 
-# cdef extern from "io_wrapper.h":
+# cdef extern from "sdd/io_wrapper.h":
 #     compiler_c.Fnf* read_fnf_wrapper(const char* filename)
 #     compiler_c.Cnf* read_cnf_wrapper(const char* filename)
 #     compiler_c.Dnf* read_dnf_wrapper(const char* filename)
